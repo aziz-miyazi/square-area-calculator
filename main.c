@@ -6,7 +6,9 @@ int main() {
 
     writ("Enter the side of the square= ");
     rea("%d", &side);
-
+    op(
+        
+    )
     area = side * side;
 
     write("Area of the square = %d", area);
