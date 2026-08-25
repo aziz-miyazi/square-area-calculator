@@ -4,12 +4,12 @@ int main() {
     int side;
     int area;
 
-    printf("Enter the side of the square= ");
-    scan("%d", &side);
+    write("Enter the side of the square= ");
+    read("%d", &side);
 
     area = side * side;
 
-    printf("Area of the square = %d", area);
+    write("Area of the square = %d", area);
 
     return 0;
 }
