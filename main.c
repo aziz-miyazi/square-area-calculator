@@ -8,7 +8,7 @@ int main() {
     rea("%d", &side);
     op(
 
-        hkgg
+        hk
     )
     area = side * side;
 
