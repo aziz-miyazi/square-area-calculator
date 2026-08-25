@@ -4,8 +4,8 @@ int main() {
     int side;
     int area;
 
-    write("Enter the side of the square= ");
-    read("%d", &side);
+    writ("Enter the side of the square= ");
+    rea("%d", &side);
 
     area = side * side;
 
