@@ -5,7 +5,7 @@ int main() {
     int area;
 
     printf("Enter the side of the square= ");
-    scanf("%d", &side);
+    ("%d", &side);
    
     area = side * side;
 
